@@ -7,13 +7,8 @@ node_modules/
 # =========================
 # Environment & Secret Files
 # =========================
-.env
-.env.*
-.env.local
 .env.*.local
 *.env
-**/.env
-**/.env.*
 **/.env.local
 **/.env.*.local
 !.env.example
@@ -68,10 +63,10 @@ lerna-debug.log*
 .DS_Store
 Thumbs.db
 .idea/
-.vscode/*
 !.vscode/extensions.json
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+config.bat
