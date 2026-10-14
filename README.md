@@ -1,6 +1,6 @@
-# E.D.I.T.H. AI 🚀
+#Multimodal-Multi-Agent-LLM-Platform
 
-**E.D.I.T.H. AI** is an advanced, multi-agent Artificial Intelligence platform powered by a distributed microservices architecture and a highly reactive React frontend. It provides users with an expansive suite of intelligent autonomous agents capable of seamlessly handling general chat conversations, complex code generation, stunning visual image rendering, web searching, and automated compilation of multi-page PDF/PPT artifacts.
+**Multimodal-Multi-Agent-LLM-Platform** is an advanced, multi-agent Artificial Intelligence platform powered by a distributed microservices architecture and a highly reactive React frontend. It provides users with an expansive suite of intelligent autonomous agents capable of seamlessly handling general chat conversations, complex code generation, stunning visual image rendering, web searching, and automated compilation of multi-page PDF/PPT artifacts.
 
 ---
 
